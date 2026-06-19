@@ -1,0 +1,8 @@
+services:
+  linux-docker:
+    image: kashifhm333/linux-docker-practice
+    container_name: linux-docker
+    ports:
+      - "3000:3000"
+    
+  

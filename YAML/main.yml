@@ -1,0 +1,28 @@
+football_players:
+  - name: Lionel Messi
+    position: Forward
+    club: Paris Saint-Germain
+  - name: Cristiano Ronaldo
+    position: Forward
+    club: Manchester United
+
+football_clubs: |
+  - name : psg
+  
+
+spices:
+  -black pepper
+  -cinnamon
+  -cumin
+
+
+spi : [ronaldo, messi, neymar]
+
+
+chai_catagories:
+  - name: chais
+    variants:
+      - masala chai
+      - ginger chai
+      
+  
